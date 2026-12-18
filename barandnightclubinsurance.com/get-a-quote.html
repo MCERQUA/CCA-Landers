@@ -656,6 +656,418 @@
               <label for="general_coverageTerminated__conditionCorrectedDescription">Describe how the condition was corrected <span class="req">*</span></label>
               <input type="text" id="general_coverageTerminated__conditionCorrectedDescription" name="general_coverageTerminated__conditionCorrectedDescription" required maxlength="150">
             </div>
+            <div class="full form-section"><h3>General Underwriting Questions</h3><p>Optional. Answer Yes or No where you can; add a short explanation for any Yes.</p></div>
+            <div class="yn full" data-label="Has Any Product, Work, Accident or Location Been Excluded, Uninsured or Self-Insured from Any Previous Coverage?">
+              <p class="yn-q">Has Any Product, Work, Accident or Location Been Excluded, Uninsured or Self-Insured from Any Previous Coverage?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_priorExclusionUninsured" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_priorExclusionUninsured" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_priorExclusionUninsured=Yes" hidden>
+              <label for="ynExplain_priorExclusionUninsured">Explain: Has Any Product, Work, Accident or Location Been Excluded, Uninsured or Self-Insured from Any Previous Coverage?</label>
+              <input type="text" id="ynExplain_priorExclusionUninsured" name="ynExplain_priorExclusionUninsured" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Was Tail Coverage Purchased Under Any Previous Policy?">
+              <p class="yn-q">Was Tail Coverage Purchased Under Any Previous Policy?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_tailCoveragePurchased" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_tailCoveragePurchased" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_tailCoveragePurchased=Yes" hidden>
+              <label for="ynExplain_tailCoveragePurchased">Explain: Was Tail Coverage Purchased Under Any Previous Policy?</label>
+              <input type="text" id="ynExplain_tailCoveragePurchased" name="ynExplain_tailCoveragePurchased" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Does Applicant Install, Service or Demonstrate Products?">
+              <p class="yn-q">Does Applicant Install, Service or Demonstrate Products?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_installServiceDemoProducts" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_installServiceDemoProducts" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_installServiceDemoProducts=Yes" hidden>
+              <label for="ynExplain_installServiceDemoProducts">Explain: Does Applicant Install, Service or Demonstrate Products?</label>
+              <input type="text" id="ynExplain_installServiceDemoProducts" name="ynExplain_installServiceDemoProducts" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Foreign Products Sold, Distributed, or Used as Components?">
+              <p class="yn-q">Foreign Products Sold, Distributed, or Used as Components?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_foreignProducts" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_foreignProducts" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_foreignProducts=Yes" hidden>
+              <label for="ynExplain_foreignProducts">Explain: Foreign Products Sold, Distributed, or Used as Components?</label>
+              <input type="text" id="ynExplain_foreignProducts" name="ynExplain_foreignProducts" maxlength="150" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Research and Development Conducted, or New Products Planned?">
+              <p class="yn-q">Research and Development Conducted, or New Products Planned?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_researchAndDevelopment" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_researchAndDevelopment" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_researchAndDevelopment=Yes" hidden>
+              <label for="ynExplain_researchAndDevelopment">Explain: Research and Development Conducted, or New Products Planned?</label>
+              <input type="text" id="ynExplain_researchAndDevelopment" name="ynExplain_researchAndDevelopment" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Guarantees, Warranties, or Hold Harmless Agreements?">
+              <p class="yn-q">Guarantees, Warranties, or Hold Harmless Agreements?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_guaranteesWarranties" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_guaranteesWarranties" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_guaranteesWarranties=Yes" hidden>
+              <label for="ynExplain_guaranteesWarranties">Explain: Guarantees, Warranties, or Hold Harmless Agreements?</label>
+              <input type="text" id="ynExplain_guaranteesWarranties" name="ynExplain_guaranteesWarranties" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Products Related to the Aircraft/Space Industry?">
+              <p class="yn-q">Products Related to the Aircraft/Space Industry?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_aircraftSpaceProducts" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_aircraftSpaceProducts" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_aircraftSpaceProducts=Yes" hidden>
+              <label for="ynExplain_aircraftSpaceProducts">Explain: Products Related to the Aircraft/Space Industry?</label>
+              <input type="text" id="ynExplain_aircraftSpaceProducts" name="ynExplain_aircraftSpaceProducts" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Products Recalled, Discontinued, or Changed?">
+              <p class="yn-q">Products Recalled, Discontinued, or Changed?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_productsRecalled" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_productsRecalled" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_productsRecalled=Yes" hidden>
+              <label for="ynExplain_productsRecalled">Explain: Products Recalled, Discontinued, or Changed?</label>
+              <input type="text" id="ynExplain_productsRecalled" name="ynExplain_productsRecalled" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Products of Others Sold or Repackaged Under Applicant Label?">
+              <p class="yn-q">Products of Others Sold or Repackaged Under Applicant Label?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_productsRepackagedUnderLabel" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_productsRepackagedUnderLabel" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_productsRepackagedUnderLabel=Yes" hidden>
+              <label for="ynExplain_productsRepackagedUnderLabel">Explain: Products of Others Sold or Repackaged Under Applicant Label?</label>
+              <input type="text" id="ynExplain_productsRepackagedUnderLabel" name="ynExplain_productsRepackagedUnderLabel" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Products Sold Under the Label of Others?">
+              <p class="yn-q">Products Sold Under the Label of Others?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_productsUnderOthersLabel" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_productsUnderOthersLabel" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_productsUnderOthersLabel=Yes" hidden>
+              <label for="ynExplain_productsUnderOthersLabel">Explain: Products Sold Under the Label of Others?</label>
+              <input type="text" id="ynExplain_productsUnderOthersLabel" name="ynExplain_productsUnderOthersLabel" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Vendors Coverage Required?">
+              <p class="yn-q">Vendors Coverage Required?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_vendorsCoverageRequired" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_vendorsCoverageRequired" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_vendorsCoverageRequired=Yes" hidden>
+              <label for="ynExplain_vendorsCoverageRequired">Explain: Vendors Coverage Required?</label>
+              <input type="text" id="ynExplain_vendorsCoverageRequired" name="ynExplain_vendorsCoverageRequired" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Does Any Named Insured Sell to Another Named Insured?">
+              <p class="yn-q">Does Any Named Insured Sell to Another Named Insured?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_sellsToOtherNamedInsured" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_sellsToOtherNamedInsured" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_sellsToOtherNamedInsured=Yes" hidden>
+              <label for="ynExplain_sellsToOtherNamedInsured">Explain: Does Any Named Insured Sell to Another Named Insured?</label>
+              <input type="text" id="ynExplain_sellsToOtherNamedInsured" name="ynExplain_sellsToOtherNamedInsured" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Any Medical Facilities Provided, or Medical Professionals Employed/Contracted?">
+              <p class="yn-q">Any Medical Facilities Provided, or Medical Professionals Employed/Contracted?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_medicalFacilities" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_medicalFacilities" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_medicalFacilities=Yes" hidden>
+              <label for="ynExplain_medicalFacilities">Explain: Any Medical Facilities Provided, or Medical Professionals Employed/Contracted?</label>
+              <input type="text" id="ynExplain_medicalFacilities" name="ynExplain_medicalFacilities" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Any Exposure to Radioactive/Nuclear Materials?">
+              <p class="yn-q">Any Exposure to Radioactive/Nuclear Materials?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_radioactiveExposure" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_radioactiveExposure" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_radioactiveExposure=Yes" hidden>
+              <label for="ynExplain_radioactiveExposure">Explain: Any Exposure to Radioactive/Nuclear Materials?</label>
+              <input type="text" id="ynExplain_radioactiveExposure" name="ynExplain_radioactiveExposure" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Do/Have Past, Present or Discontinued Operations Involved Storing, Treating, Discharging, Applying, Disposing or Transporting Hazardous Material?">
+              <p class="yn-q">Do/Have Past, Present or Discontinued Operations Involved Storing, Treating, Discharging, Applying, Disposing or Transporting Hazardous Material?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_hazardousMaterialOps" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_hazardousMaterialOps" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_hazardousMaterialOps=Yes" hidden>
+              <label for="ynExplain_hazardousMaterialOps">Explain: Do/Have Past, Present or Discontinued Operations Involved Storing, Treating, Discharging, Applying, Disposing or Transporting Hazardous Material?</label>
+              <input type="text" id="ynExplain_hazardousMaterialOps" name="ynExplain_hazardousMaterialOps" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Any Operations Sold, Acquired or Discontinued in the Last 5 Years?">
+              <p class="yn-q">Any Operations Sold, Acquired or Discontinued in the Last 5 Years?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_operationsSoldAcquired" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_operationsSoldAcquired" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_operationsSoldAcquired=Yes" hidden>
+              <label for="ynExplain_operationsSoldAcquired">Explain: Any Operations Sold, Acquired or Discontinued in the Last 5 Years?</label>
+              <input type="text" id="ynExplain_operationsSoldAcquired" name="ynExplain_operationsSoldAcquired" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Do You Rent or Loan Equipment to Others?">
+              <p class="yn-q">Do You Rent or Loan Equipment to Others?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_rentOrLoanEquipment" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_rentOrLoanEquipment" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_rentOrLoanEquipment=Yes" hidden>
+              <label for="ynExplain_rentOrLoanEquipment">Explain: Do You Rent or Loan Equipment to Others?</label>
+              <input type="text" id="ynExplain_rentOrLoanEquipment" name="ynExplain_rentOrLoanEquipment" maxlength="72" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Any Parking Facilities Owned or Rented?">
+              <p class="yn-q">Any Parking Facilities Owned or Rented?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_parkingFacilities" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_parkingFacilities" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_parkingFacilities=Yes" hidden>
+              <label for="ynExplain_parkingFacilities">Explain: Any Parking Facilities Owned or Rented?</label>
+              <input type="text" id="ynExplain_parkingFacilities" name="ynExplain_parkingFacilities" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Is a Fee Charged for Parking?">
+              <p class="yn-q">Is a Fee Charged for Parking?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_parkingFeeCharged" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_parkingFeeCharged" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_parkingFeeCharged=Yes" hidden>
+              <label for="ynExplain_parkingFeeCharged">Explain: Is a Fee Charged for Parking?</label>
+              <input type="text" id="ynExplain_parkingFeeCharged" name="ynExplain_parkingFeeCharged" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Recreation Facilities Provided?">
+              <p class="yn-q">Recreation Facilities Provided?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_recreationFacilities" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_recreationFacilities" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_recreationFacilities=Yes" hidden>
+              <label for="ynExplain_recreationFacilities">Explain: Recreation Facilities Provided?</label>
+              <input type="text" id="ynExplain_recreationFacilities" name="ynExplain_recreationFacilities" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Are There Any Lodging Operations, Including Apartments?">
+              <p class="yn-q">Are There Any Lodging Operations, Including Apartments?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_lodgingOperations" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_lodgingOperations" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_lodgingOperations=Yes" hidden>
+              <label for="ynExplain_lodgingOperations">Explain: Are There Any Lodging Operations, Including Apartments?</label>
+              <input type="text" id="ynExplain_lodgingOperations" name="ynExplain_lodgingOperations" maxlength="100" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Is There a Swimming Pool on the Premises?">
+              <p class="yn-q">Is There a Swimming Pool on the Premises?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_swimmingPool" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_swimmingPool" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_swimmingPool=Yes" hidden>
+              <label for="ynExplain_swimmingPool">Explain: Is There a Swimming Pool on the Premises?</label>
+              <input type="text" id="ynExplain_swimmingPool" name="ynExplain_swimmingPool" maxlength="150" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Are Social Events Sponsored?">
+              <p class="yn-q">Are Social Events Sponsored?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_socialEvents" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_socialEvents" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_socialEvents=Yes" hidden>
+              <label for="ynExplain_socialEvents">Explain: Are Social Events Sponsored?</label>
+              <input type="text" id="ynExplain_socialEvents" name="ynExplain_socialEvents" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Are Athletic Teams Sponsored?">
+              <p class="yn-q">Are Athletic Teams Sponsored?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_athleticTeams" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_athleticTeams" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_athleticTeams=Yes" hidden>
+              <label for="ynExplain_athleticTeams">Explain: Are Athletic Teams Sponsored?</label>
+              <input type="text" id="ynExplain_athleticTeams" name="ynExplain_athleticTeams" maxlength="150" placeholder="Short explanation">
+              <label for="athleticSportDescription" class="sub">Sport played by the sponsored team(s)</label>
+              <input type="text" id="athleticSportDescription" name="athleticSportDescription" maxlength="24">
+              <label for="athleticSponsorshipExtent" class="sub">Extent of sponsorship</label>
+              <input type="text" id="athleticSponsorshipExtent" name="athleticSponsorshipExtent" maxlength="41">
+            </div>
+            <div class="yn full" data-label="Any Structural Alterations Contemplated?">
+              <p class="yn-q">Any Structural Alterations Contemplated?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_structuralAlterations" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_structuralAlterations" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_structuralAlterations=Yes" hidden>
+              <label for="ynExplain_structuralAlterations">Explain: Any Structural Alterations Contemplated?</label>
+              <input type="text" id="ynExplain_structuralAlterations" name="ynExplain_structuralAlterations" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Any Demolition Exposure Contemplated?">
+              <p class="yn-q">Any Demolition Exposure Contemplated?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_demolitionExposure" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_demolitionExposure" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_demolitionExposure=Yes" hidden>
+              <label for="ynExplain_demolitionExposure">Explain: Any Demolition Exposure Contemplated?</label>
+              <input type="text" id="ynExplain_demolitionExposure" name="ynExplain_demolitionExposure" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Has Applicant Been Active in, or Is Currently Active in, Joint Ventures?">
+              <p class="yn-q">Has Applicant Been Active in, or Is Currently Active in, Joint Ventures?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_activeJointVentures" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_activeJointVentures" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_activeJointVentures=Yes" hidden>
+              <label for="ynExplain_activeJointVentures">Explain: Has Applicant Been Active in, or Is Currently Active in, Joint Ventures?</label>
+              <input type="text" id="ynExplain_activeJointVentures" name="ynExplain_activeJointVentures" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Do You Lease Employees to or from Other Employers?">
+              <p class="yn-q">Do You Lease Employees to or from Other Employers?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_leaseEmployees" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_leaseEmployees" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_leaseEmployees=Yes" hidden>
+              <label for="ynExplain_leaseEmployees">Explain: Do You Lease Employees to or from Other Employers?</label>
+              <input type="text" id="ynExplain_leaseEmployees" name="ynExplain_leaseEmployees" maxlength="150" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Is There a Labor Interchange with Any Other Business or Subsidiaries?">
+              <p class="yn-q">Is There a Labor Interchange with Any Other Business or Subsidiaries?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_laborInterchange" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_laborInterchange" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_laborInterchange=Yes" hidden>
+              <label for="ynExplain_laborInterchange">Explain: Is There a Labor Interchange with Any Other Business or Subsidiaries?</label>
+              <input type="text" id="ynExplain_laborInterchange" name="ynExplain_laborInterchange" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Are Day Care Facilities Operated or Controlled?">
+              <p class="yn-q">Are Day Care Facilities Operated or Controlled?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_dayCareFacilities" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_dayCareFacilities" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_dayCareFacilities=Yes" hidden>
+              <label for="ynExplain_dayCareFacilities">Explain: Are Day Care Facilities Operated or Controlled?</label>
+              <input type="text" id="ynExplain_dayCareFacilities" name="ynExplain_dayCareFacilities" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Have Any Crimes Occurred or Been Attempted on Your Premises Within the Last 3 Years?">
+              <p class="yn-q">Have Any Crimes Occurred or Been Attempted on Your Premises Within the Last 3 Years?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_crimesOnPremises" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_crimesOnPremises" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_crimesOnPremises=Yes" hidden>
+              <label for="ynExplain_crimesOnPremises">Explain: Have Any Crimes Occurred or Been Attempted on Your Premises Within the Last 3 Years?</label>
+              <input type="text" id="ynExplain_crimesOnPremises" name="ynExplain_crimesOnPremises" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Does the Business&#x27; Promotional Literature Make Any Representation About the Safety or Security of the Premises?">
+              <p class="yn-q">Does the Business&#x27; Promotional Literature Make Any Representation About the Safety or Security of the Premises?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="yn_promotionalSafetyClaims" value="Yes"> Yes</label>
+                <label><input type="radio" name="yn_promotionalSafetyClaims" value="No"> No</label>
+              </div>
+            </div>
+<div class="field full" data-if="yn_promotionalSafetyClaims=Yes" hidden>
+              <label for="ynExplain_promotionalSafetyClaims">Explain: Does the Business' Promotional Literature Make Any Representation About the Safety or Security of the Premises?</label>
+              <input type="text" id="ynExplain_promotionalSafetyClaims" name="ynExplain_promotionalSafetyClaims" maxlength="136" placeholder="Short explanation">
+            </div>
+            <div class="yn full" data-label="Rented or Loaned Equipment Type (check all that apply)" data-if="yn_rentOrLoanEquipment=Yes" hidden>
+              <p class="yn-q">Rented or Loaned Equipment Type (check all that apply)</p>
+              <div class="yn-opts">
+                <input type="hidden" name="rentEquipmentTypes" value="" data-join="rentEquipmentTypes">
+                <label><input type="checkbox" name="rentEquipmentTypes" data-pick="rentEquipmentTypes" value="Small Tools"> Small Tools</label>
+                <label><input type="checkbox" name="rentEquipmentTypes" data-pick="rentEquipmentTypes" value="Large Equipment"> Large Equipment</label>
+              </div>
+            </div>
+            <div class="yn full" data-label="Was instruction given to those renting or borrowing the equipment?" data-if="yn_rentOrLoanEquipment=Yes" hidden>
+              <p class="yn-q">Was instruction given to those renting or borrowing the equipment?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="rentEquipmentInstructionGiven" value="Yes"> Yes</label>
+                <label><input type="radio" name="rentEquipmentInstructionGiven" value="No"> No</label>
+              </div>
+            </div>
+            <div class="yn full" data-label="Is the sponsored sport a contact sport?" data-if="yn_athleticTeams=Yes" hidden>
+              <p class="yn-q">Is the sponsored sport a contact sport?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="athleticContactSport" value="Yes"> Yes</label>
+                <label><input type="radio" name="athleticContactSport" value="No"> No</label>
+              </div>
+            </div>
+            <div class="yn full" data-label="Is workers compensation carried on the leased employees?" data-if="yn_leaseEmployees=Yes" hidden>
+              <p class="yn-q">Is workers compensation carried on the leased employees?</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="leaseEmployeesWorkersCompCarried" value="Yes"> Yes</label>
+                <label><input type="radio" name="leaseEmployeesWorkersCompCarried" value="No"> No</label>
+              </div>
+            </div>
+            <div class="yn full" data-label="Sponsored Athletic Team Age Group" data-if="yn_athleticTeams=Yes" hidden>
+              <p class="yn-q">Sponsored Athletic Team Age Group</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="athleticTeamAgeGroup" value="12 and Under"> 12 and Under</label>
+                <label><input type="radio" name="athleticTeamAgeGroup" value="13 Through 18"> 13 Through 18</label>
+                <label><input type="radio" name="athleticTeamAgeGroup" value="Over 18"> Over 18</label>
+              </div>
+            </div>
+            <div class="yn full" data-label="Pool Construction" data-if="yn_swimmingPool=Yes" hidden>
+              <p class="yn-q">Pool Construction</p>
+              <div class="yn-opts">
+                <label><input type="radio" name="poolConstruction" value="Above Ground"> Above Ground</label>
+                <label><input type="radio" name="poolConstruction" value="In Ground"> In Ground</label>
+              </div>
+            </div>
+            <div class="yn full" data-label="Pool Safety Features (check all that apply)" data-if="yn_swimmingPool=Yes" hidden>
+              <p class="yn-q">Pool Safety Features (check all that apply)</p>
+              <div class="yn-opts">
+                <input type="hidden" name="poolSafetyFeatures" value="" data-join="poolSafetyFeatures">
+                <label><input type="checkbox" name="poolSafetyFeatures" data-pick="poolSafetyFeatures" value="Approved Fence"> Approved Fence</label>
+                <label><input type="checkbox" name="poolSafetyFeatures" data-pick="poolSafetyFeatures" value="Limited Access"> Limited Access</label>
+                <label><input type="checkbox" name="poolSafetyFeatures" data-pick="poolSafetyFeatures" value="Diving Board"> Diving Board</label>
+                <label><input type="checkbox" name="poolSafetyFeatures" data-pick="poolSafetyFeatures" value="Slide"> Slide</label>
+                <label><input type="checkbox" name="poolSafetyFeatures" data-pick="poolSafetyFeatures" value="Life Guard"> Life Guard</label>
+              </div>
+            </div>
             <div class="full form-section"><h3>Loss History</h3></div>
             <div class="yn full" data-label="Any Losses or Claims in the Last 3 Years?">
               <p class="yn-q">Any Losses or Claims in the Last 3 Years? <span class="req">*</span></p>
@@ -845,6 +1257,15 @@
       // Leave blank optional fields out of the submission (Netlify Forms would store them as empty values).
       // Undone if the visitor comes back to the page.
       function prepareSubmit() {
+        f.querySelectorAll('input[data-join]').forEach(function (h) {
+          if (h.disabled) return;
+          var picks = [];
+          f.querySelectorAll('input[data-pick="' + h.getAttribute('data-join') + '"]').forEach(function (c) {
+            if (!c.disabled && c.checked) picks.push(c.value);
+            if (!c.disabled) { c.disabled = true; c.setAttribute('data-qoff', '1'); }
+          });
+          h.value = picks.join(', ');
+        });
         f.querySelectorAll('input,select,textarea').forEach(function (el) {
           if (el.disabled || el.name === 'form-name' || el.type === 'radio' || el.type === 'checkbox') return;
           if ((el.value || '').trim() === '') { el.disabled = true; el.setAttribute('data-qoff', '1'); }
