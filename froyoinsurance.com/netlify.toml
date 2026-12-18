@@ -3,3 +3,8 @@
 
 [build.environment]
   NODE_VERSION = "16"
+
+# Quote-detail form handler (ACORD port): validates, then forwards to Netlify Forms.
+[functions]
+  directory = "netlify/functions"
+  included_files = ["netlify/functions/quote-detail-spec.json"]
